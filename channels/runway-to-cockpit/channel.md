@@ -30,6 +30,16 @@ add checks and extra options at its steps; they never replace the engine's rende
 | 7 Improve | `/yt-retention`, `/yt-stats` | retention drops go to `retention-notes.md` and one line to `ops/IMPROVEMENTS.md`. |
 | after upload | `/yt-reply` | draft replies, pin a quiz question; post only on his yes. |
 
+## Running the checks for this channel
+- Titles: `YT_ACRONYMS="ICAO,DGCA,IATA,EASA,ECAC,FAA,ANC,ATC,CPL,ATPL,CAA,VFR,IFR,AIP,CTA,VMC,IMC,RVR,MDA,BVA,CAR,EUROCONTROL" python3 .claude/skills/yt-title/titlecheck.py check titles.txt`.
+  The ` | DGCA Air Regulations Ep N` ending always runs past the ~60 characters a phone shows: that is fine
+  as long as the first ~55 characters carry the topic and the hook (test, 17 Dec 2026).
+- Description: put the main search phrase word for word in the first 150 characters (Ep 4 said "air law
+  convention" and "Montreal 1999", so "air law conventions" and "Montreal Convention" were missed). Chapters are
+  added by `engine/build.py`, so check `out/<series>/<code>/description.txt`, not the YAML.
+- Humanizer: clean only removes double spaces left by `[[pause]]` markers here; use `score`, and never paste
+  `clean` output back over the YAML.
+
 ## Hard rules (from the production team)
 - Facts only from `rtc-research-desk` fact sheets with primary sources; "as of <month year>" on changing law
   (BVA 2024; Bharatiya Vayuyan Niyam 2026 from 1 Jan 2027).

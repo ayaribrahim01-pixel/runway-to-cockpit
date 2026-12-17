@@ -38,7 +38,9 @@ def check(title):
     if '<' in title or '>' in title:
         ok = False
         notes.append('YouTube does not allow < or > in a title')
-    caps = [w for w in re.findall(r"[A-Za-z']+", title) if len(w) > 2 and w.isupper()]
+    # YT_ACRONYMS="ICAO,DGCA,..." lists a channel's normal acronyms, which are not shouting.
+    known = {a.strip().upper() for a in os.environ.get('YT_ACRONYMS', '').split(',') if a.strip()}
+    caps = [w for w in re.findall(r"[A-Za-z']+", title) if len(w) > 2 and w.isupper() and w not in known]
     if len(caps) > 2:
         notes.append(f'{len(caps)} words in capitals reads as shouting: {" ".join(caps)}')
     if title != title.strip():
