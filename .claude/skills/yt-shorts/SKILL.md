@@ -9,6 +9,12 @@ description: >-
 
 # Five Shorts from one video
 
+> **Which channel (read first).** Ibrahim runs several channels; work on one per chat and never mix them.
+> Pick it from `channels/README.md` in the runway-to-cockpit repo (Runway To Cockpit is the default there).
+> Every `<channel>/` path below means that channel's folder, e.g. `channels/runway-to-cockpit/`.
+> No Chrome connector in this session? Use the fallbacks in `channels/README.md` (vidIQ, the repo's
+> analytics) instead of stopping.
+
 Needs ffmpeg (`ffmpeg -version`). If it's missing, say how to install it
 (Mac: `brew install ffmpeg`, Windows: `winget install ffmpeg`) and stop.
 

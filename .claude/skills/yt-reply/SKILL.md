@@ -9,6 +9,12 @@ description: >-
 
 # Reply to your comments
 
+> **Which channel (read first).** Ibrahim runs several channels; work on one per chat and never mix them.
+> Pick it from `channels/README.md` in the runway-to-cockpit repo (Runway To Cockpit is the default there).
+> Every `<channel>/` path below means that channel's folder, e.g. `channels/runway-to-cockpit/`.
+> No Chrome connector in this session? Use the fallbacks in `channels/README.md` (vidIQ, the repo's
+> analytics) instead of stopping.
+
 ## Chrome
 
 This needs Claude connected to the user's Chrome: in Claude, **Customize,
@@ -23,7 +29,7 @@ Group them: questions, thanks, disagreements, ideas for videos, spam.
 
 ## Draft
 
-One reply each, in the user's voice (`~/.claude/youtube/voice.md`), short,
+One reply each, in the user's voice (`<channel>/voice.md`), short,
 and never the same wording twice. Answer the actual question. Questions you
 can't answer from the video: say so and leave them for the user. Note any
 comment that asks for a video (that goes to `/yt-ideas`).

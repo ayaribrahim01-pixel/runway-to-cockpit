@@ -7,7 +7,7 @@
       included, marked), the spikes where people rewatch, and prints the transcript at each.
 
   python3 retention.py note "Video title" 0:42 "why they left" "the fix"
-      Adds one finding to ~/.claude/youtube/retention-notes.md, which yt-script reads before writing.
+      Adds one finding to $YT_CHANNEL_DIR/retention-notes.md (default ~/.claude/youtube/), which yt-script reads before writing.
 
 Plain Python 3, no installs. Sends nothing anywhere.
 """
@@ -17,7 +17,9 @@ import os
 import re
 import sys
 
-NOTES = os.path.join(os.path.expanduser('~'), '.claude', 'youtube', 'retention-notes.md')
+# Channel folder: set YT_CHANNEL_DIR (e.g. channels/runway-to-cockpit) so notes go to the right channel.
+NOTES = os.path.join(os.environ.get('YT_CHANNEL_DIR') or os.path.join(os.path.expanduser('~'), '.claude', 'youtube'),
+                     'retention-notes.md')
 INTRO = 30  # seconds: every video loses people at the start; drops in here are compared, not alarmed on
 
 

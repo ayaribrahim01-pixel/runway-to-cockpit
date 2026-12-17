@@ -9,7 +9,13 @@ description: >-
 
 # Ten titles
 
-1. Read `~/.claude/youtube/channel.md` (niche, audience) if it exists, and
+> **Which channel (read first).** Ibrahim runs several channels; work on one per chat and never mix them.
+> Pick it from `channels/README.md` in the runway-to-cockpit repo (Runway To Cockpit is the default there).
+> Every `<channel>/` path below means that channel's folder, e.g. `channels/runway-to-cockpit/`.
+> No Chrome connector in this session? Use the fallbacks in `channels/README.md` (vidIQ, the repo's
+> analytics) instead of stopping.
+
+1. Read `<channel>/channel.md` (niche, audience) if it exists, and
    ask what the video is about if that isn't clear.
 2. Look at the thirty formulas:
 

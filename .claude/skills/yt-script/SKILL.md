@@ -10,14 +10,20 @@ description: >-
 
 # Write the script
 
-1. **Your setup.** Read `~/.claude/youtube/voice.md` and
-   `~/.claude/youtube/channel.md`. If either is missing, make it now:
+> **Which channel (read first).** Ibrahim runs several channels; work on one per chat and never mix them.
+> Pick it from `channels/README.md` in the runway-to-cockpit repo (Runway To Cockpit is the default there).
+> Every `<channel>/` path below means that channel's folder, e.g. `channels/runway-to-cockpit/`.
+> No Chrome connector in this session? Use the fallbacks in `channels/README.md` (vidIQ, the repo's
+> analytics) instead of stopping.
+
+1. **Your setup.** Read `<channel>/voice.md` and
+   `<channel>/channel.md`. If either is missing, make it now:
    - `voice.md`: ask for two or three of the user's own scripts or video
      transcripts, fill in `voice-template.md` (in this folder) from them,
      show it, and save it.
    - `channel.md`: fill in `channel-template.md` with the user (niche, who
      watches, how long the videos run, upload days) and save it.
-2. **Retention notes.** Read `~/.claude/youtube/retention-notes.md` if it
+2. **Retention notes.** Read `<channel>/retention-notes.md` if it
    exists (`/yt-retention` writes it). Every note is a place viewers left
    before. Don't repeat any of them in this script, and say which ones you
    avoided.

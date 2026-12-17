@@ -9,7 +9,13 @@ description: >-
 
 # Video ideas
 
-1. **Channels.** Read `~/.claude/youtube/channel.md` for the niche and
+> **Which channel (read first).** Ibrahim runs several channels; work on one per chat and never mix them.
+> Pick it from `channels/README.md` in the runway-to-cockpit repo (Runway To Cockpit is the default there).
+> Every `<channel>/` path below means that channel's folder, e.g. `channels/runway-to-cockpit/`.
+> No Chrome connector in this session? Use the fallbacks in `channels/README.md` (vidIQ, the repo's
+> analytics) instead of stopping.
+
+1. **Channels.** Read `<channel>/channel.md` for the niche and
    similar channels; ask for five to ten if there are none.
 2. **Collect.** With Chrome connected (Customize, then Connectors, then
    Chrome), open each channel's **Videos** tab, sorted by latest, at a

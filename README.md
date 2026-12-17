@@ -18,6 +18,11 @@ every lesson, growth reviews and the run log, plus a copy of this project. A sch
 checks it and sends the files to the owner to schedule (see `ops/DAILY_RUN.md`). When GitHub + YouTube are connected,
 the workflows below take over the upload.
 
+## YouTube skills and other channels
+The `yt-*` skills in `.claude/skills/` (titles, hooks, thumbnails to test, Shorts, SEO checks, humanizer, retention
+notes) read each channel's profile from `channels/`. See `channels/README.md` for which skill fits which step of the
+weekly build, and the vidIQ fallbacks when Chrome isn't connected.
+
 ## How it works
 
 ```
